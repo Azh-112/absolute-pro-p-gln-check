@@ -1,0 +1,23 @@
+# lake env lean Verify.lean   (run 2026-12-29T21:47Z)
+# leanprover/lean4:v4.34.1; gln 9924a353b78b2920c20fdf585ae0e302d6206451; mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+'VerifyAbsoluteProP.check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VerifyAbsoluteProP.nondegenerate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VerifyAbsoluteProP.satisfiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VerifyAbsoluteProP.core_le_geom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VerifyAbsoluteProP.profinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VerifyAbsoluteProP.kernel_normal_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VerifyAbsoluteProP.free_rank_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VerifyAbsoluteProP.counterexample_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProPGrothendieck.ForallProSigmaSurfaceQuotients.uncountableFourPuncturedLines_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ProPGrothendieck.ForallProSigmaSurfaceQuotients.groupDeterminesNeitherField_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ProPGrothendieck.ForallProSigmaSurfaceQuotients.j_ad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProPGrothendieck.ForallProSigmaSurfaceQuotients.j_fr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProPGrothendieck.ForallProSigmaSurfaceQuotients.memberDegree_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ProPGrothendieck.ForallProSigmaSurfaceQuotients.ap_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+# exit 0
